@@ -6,6 +6,5 @@
 
 
 1. db.properties 
-`~/.gitignore:90:db.properties    db.properties` This file is ignored in personal .gitignore
+`~/.gitignore:90:db.properties    db.properties` (This file is ignored in personal .gitignore)
 
- 
